@@ -1,0 +1,74 @@
+.ai-partner-container {
+  width: 100%;
+  margin-top: 60px;
+  padding: 40px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+}
+
+.ai-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.persona-buttons button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  background: rgba(120, 80, 255, 0.3);
+  border: 1px solid rgba(140, 80, 255, 0.4);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.persona-buttons button.active {
+  background: #7d4dff;
+  border-color: #a783ff;
+}
+
+.persona-buttons button:hover {
+  background: rgba(120, 80, 255, 0.5);
+}
+
+.message-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.message-box input {
+  width: 280px;
+  padding: 12px;
+  border-radius: 12px 0 0 12px;
+  border: none;
+  outline: none;
+}
+
+.send-btn {
+  padding: 12px 20px;
+  border-radius: 0 12px 12px 0;
+  background: #7d4dff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.send-btn:hover {
+  background: #9b6bff;
+}
+
+.ai-reply {
+  margin-top: 25px;
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  color: white;
+  font-size: 1.1rem;
+}

@@ -1,0 +1,52 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap');
+
+:root {
+  /* --- 2025 Cosmic Palette --- */
+  --bg-deep: #0a0a0c;
+  --bg-surface: #13131f;
+  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --accent-glow: #7c5fff;
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(20, 20, 35, 0.7);
+  --glass-highlight: rgba(255, 255, 255, 0.03);
+  
+  /* Text Colors */
+  --text-main: #ffffff;
+  --text-muted: #a0a0b0;
+  
+  /* Spacing & Radius */
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg-deep);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #333344;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555566;
+}
